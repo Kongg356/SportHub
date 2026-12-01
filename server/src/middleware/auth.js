@@ -1,5 +1,5 @@
 const jwt = require('jsonwebtoken');
-const { User } = require('./models');
+const { User } = require('../models');
 
 // auth() = cần đăng nhập; auth(['owner']) = cần đúng vai trò. Kiểm tra quyền luôn ở backend.
 const auth = (roles = []) => async (req, res, next) => {
